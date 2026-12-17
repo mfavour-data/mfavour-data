@@ -1,5 +1,5 @@
 ## About me
-# Hola, I'm Michael Favour
+# Hola, I am  Michael Favour
 
 Data science and AI student, Breda University of Applied Sciences, Netherlands
 
